@@ -1,0 +1,12 @@
+.Contact_Section{
+    max-width: 1000px;
+    margin: 0 auto;
+    height: auto;
+}
+.Contact_Section h1 {
+    font-size: 40px;
+    font-weight: 800px;
+}
+.Contact_Section p {
+    font-weight: 400;
+}

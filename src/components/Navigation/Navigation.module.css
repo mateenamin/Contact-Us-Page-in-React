@@ -1,0 +1,12 @@
+.Navigation{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 65px;
+}
+.Navigation ul {
+  display: flex;
+  list-style: none;
+  gap: 26px;
+  font-weight: 500;
+}
